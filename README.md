@@ -7,7 +7,7 @@ This repository accompanies the Team 05 Moodle project archive. We evaluated whe
 ## What is here
 
 - `Team05_Executed_Analysis.ipynb` contains the notebook code and visual design discussion. The course archive includes the executed copy.
-- `results/figures/` contains the seven exhibits. `results/test_metrics.csv` and `results/cohort_rule_reconciliation.csv` record aggregate outputs.
+- The seven numbered PNG files contain the exhibits. `test_metrics.csv` and `cohort_rule_reconciliation.csv` record aggregate outputs.
 - `DATA_DICTIONARY.md` explains the cleaned data fields.
 
 The delivered-order run contains 48,642 eligible customers and 766 repeat purchasers. The held-out set has 9,729 customers. The gain over the controls is small. Comparison with the report requires checking both the order definition and model split.
@@ -18,6 +18,6 @@ Install the packages with `python -m pip install -r requirements.txt`. Obtain Ol
 
 ## Selected figures
 
-![Repeat purchasing rates by group](results/figures/02_group_repeat_rates.png)
+![Repeat purchasing rates by group](02_group_repeat_rates.png)
 
-![Held-out average precision with uncertainty](results/figures/06_model_average_precision.png)
+![Held-out average precision with uncertainty](06_model_average_precision.png)
